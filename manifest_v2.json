@@ -1,6 +1,6 @@
 {
   "item": {
-    "id": "care.juanjuan.box",
+    "id": "com.lhy.juanjuan",
     "restype": "quick_app",
     "name": "卷卷小盒",
     "description": "为跨性别者打造的腕上用药与关怀手账 🍥🏳️‍⚧️\n\n卷卷小盒，陪你慢慢成为喜欢的自己。\n\n这是一款专为跨性别群体设计的 Xiaomi Vela 穿戴快应用。以温柔的蓝粉白配色和可爱的卷卷为伴，将激素管理、用药记录与日常关怀装进你的手腕。\n\n无论你是 MtF、FtM、非二元性别者，还是正在探索自己的身份，都可以在这里找到属于自己的小小空间。\n\n🍥 个性化关怀\n首次进入即可选择关怀偏好，随时自由切换，每一种身份都值得被尊重。\n\n💊 用药记录与计划\n内置 40 个药品及剂型记录入口，涵盖雌激素、抗雄药物、睾酮及多种注射制剂。支持剂量换算、周期计划、用药打卡、历史补记与重复记录提醒。\n\n📊 激素水平与趋势\n支持雌二醇参考曲线、药物相对变化趋势、激素单位换算及 13 项化验指标记录，让每一次变化都有迹可循。\n\n🌱 身体成长档案\n记录身高、体重和身体感受，回顾一路走来的点滴变化。\n\n💌 属于你的关怀小盒\n每日暖心语录、心情打卡、语录收藏、呼吸放松和复诊备忘。在疲惫或迷茫的时候，给自己一点温柔。\n\n🔒 重视个人隐私\n无需注册账号，支持离线使用，数据仅保存在本机，提供隐私遮罩与一键清空功能。\n\n🏳️‍⚧️ 每一种真实，都值得被温柔以待。\n\n你不需要按照任何人的进度生活。慢一点也没关系，卷卷会陪着你。\n\n温馨提示\n本应用仅用于个人健康记录与科普参考，不提供医疗诊断或用药建议。药物浓度参考曲线存在个体差异，实际激素水平请以正规医疗机构的化验结果为准。用药及调整方案请遵循专业医生指导。",
@@ -10,7 +10,7 @@
       "media/03-care.webp"
     ],
     "icon": "media/logo.png",
-    "cover": "media/00-cover.webp",
+    "cover": "media/download.png",
     "author": [
       {
         "name": "lhy",
@@ -22,82 +22,82 @@
   "downloads": {
     "xmws5": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmws541": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmws4": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmws441": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmws4xring": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmws3": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmb9p": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmb9": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmb11nfc": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmb11": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmb10p": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmb10nfc": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmb10": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmrw6": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmrw5xring": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     },
     "xmrw5": {
       "version": "1.0.0",
-      "file_name": "downloads/care.juanjuan.box.release.1.0.0.rpk",
+      "file_name": "downloads/com.lhy.juanjuan.release.1.0.0.rpk",
       "versionCode": 1
     }
   },
